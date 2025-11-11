@@ -1,0 +1,18 @@
+# Ignore compiled code, backups, and logs
+*.pyc
+*.log
+
+# Ignore backups and generated files
+s3-backup-storage/
+database/
+
+# Ignore configuration secrets
+config.ini 
+
+# Ignore Docker files and temporary executable files
+db_setup.sh
+automation_logrotate.conf 
+daily_runner.sh
+
+# Ignore local metadata
+.DS_Store
